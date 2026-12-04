@@ -1,6 +1,6 @@
-# LLM-MCP
+# Local Offload
 
-An MCP server that lets Claude (or another MCP client) hand work to local [Ollama](https://ollama.com) models and get back only a
+Let your AI assistant hand work to local models. Local Offload is an MCP server that lets Claude (or another MCP client) hand work to local [Ollama](https://ollama.com) models and get back only a
 short result. The server reads the files itself, so bulk material never uses your assistant's context, and it stays on your
 computer unless you point the server at another machine.
 
@@ -26,7 +26,7 @@ file is not replaced unless you ask, and then a backup is kept. **What a local m
 pip install -r requirements.txt
 ollama pull gemma3:27b
 python core.py --selftest
-claude mcp add llm-mcp -- python /full/path/to/server.py
+claude mcp add local-offload -- python /full/path/to/server.py
 ```
 
 `config.json` beside the scripts is optional:

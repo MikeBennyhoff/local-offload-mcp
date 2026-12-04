@@ -1,4 +1,4 @@
-"""LocalLLM core: a thin, generic bridge from Claude to local Ollama models.
+"""Local Offload core: a thin, generic bridge from Claude to local Ollama models.
 
 Claude hands a task (plus files to read) to a local model and gets back only the short
 result, so raw material never costs Claude tokens. Presets ("profiles") pick the model and

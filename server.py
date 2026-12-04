@@ -1,4 +1,4 @@
-"""LocalLLM MCP server -- a generic bridge from Claude to local Ollama models.
+"""Local Offload MCP server -- a generic bridge from Claude to local Ollama models.
 
 Claude delegates token-heavy, low-judgment work (summaries, extraction, first-draft code,
 a second-opinion review, email polish) to a local model and receives only the short result.
@@ -26,9 +26,9 @@ def build_server():
     from mcp.server.mcpserver import MCPServer
 
     server = MCPServer(
-        name="LLM-MCP",
+        name="local-offload",
         instructions=(
-            "LocalLLM: local Ollama models behind one tool. Use ask_local to offload work that is "
+            "Local Offload: local Ollama models behind one tool. Use ask_local to offload work that is "
             "high in tokens but low in judgment: summarize logs/files, classify, extract fields, draft "
             "boilerplate or tests, get a second-opinion code review. Pass file `paths` so the server "
             "reads them and the raw text never costs Claude tokens; ask for a short result. "
