@@ -1,5 +1,10 @@
 # Local Offload
 
+**What it does:** An MCP server that lets Claude and other AI assistants hand bulk work to local Ollama models.  
+**Who it is for:** People who use an AI assistant and have a graphics card that can run local models.  
+**Install:** clone this repository, then follow [Set up](#set-up) below (Python 3.11 or later and Ollama).  
+**More:** [Free tools](https://bps-corp.com/Free/Tools). SQL Server audits, monitoring and AI tools: [Bennyhoff Products and Services](https://bps-corp.com).
+
 Let your AI assistant hand work to local models. Local Offload is an MCP server that lets Claude (or another MCP client) hand work to local [Ollama](https://ollama.com) models and get back only a
 short result. The server reads the files itself, so bulk material never uses your assistant's context, and it stays on your
 computer unless you point the server at another machine.
